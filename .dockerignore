@@ -3,5 +3,4 @@ dist
 coverage
 .git
 .env
-docs
 test
